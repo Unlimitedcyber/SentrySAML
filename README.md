@@ -20,9 +20,39 @@ The desktop interface uses Python's built-in Tk GUI toolkit; it adds no third-pa
 The installer detects common Linux families and prints a matching prerequisite hint if Tkinter or `venv` is missing. It does not run a package manager or use `sudo` itself. Package names can vary by release, and a custom-built Python must have Tk support compiled for that same interpreter.
 
 Extract the SentrySAML project archive, open a terminal in the extracted project folder, and run the one-time per-user installer:
+## Install on Linux
+
+Python 3.10 or later is required. On Debian, Ubuntu, or Kali, install the prerequisites:
 
 ```bash
+sudo apt update
+sudo apt install python3 python3-venv python3-tk python3-pip
+```
+
+Download the source archive and checksum file, then run:
+
+```bash
+sha256sum -c SentrySAML-0.7.0-patched.sha256
+tar -xzf SentrySAML-0.7.0-patched.tar.gz
+cd sentrysaml-0.7.0
 ./install-linux.sh
+```
+
+The installer creates a project-local `.venv` and may download Python dependencies from PyPI.
+
+Verify and launch:
+
+```bash
+./sentrysaml.sh --version
+./sentrysaml-gui.sh
+```
+
+You can also launch **SentrySAML** from the Applications menu.
+
+To uninstall while retaining saved reports and local history:
+
+```bash
+./install-linux.sh --uninstall
 ```
 
 The installer validates the complete release, creates a project-local `.venv`, and builds a wheel **before** removing any existing installation. It then installs the application as a regular (non-editable) package with its XML security dependencies and registers the supplied PNG icon in the user's Applications menu. The old `samlprobe` CLI command and Python import package remain available as compatibility aliases. The existing `samlprobe` local state directories are retained for compatibility; local inspection history is **off by default**, so no history database is touched unless you explicitly select a history mode. After setup, launch **SentrySAML** from the desktop Applications menu; analysis does not require a terminal. No `sudo` is used by the installer. If you move the project folder later, run the installer again to refresh the menu entry and installed package.
