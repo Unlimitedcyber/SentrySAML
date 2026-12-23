@@ -1,0 +1,16 @@
+include LICENSING.md
+include CHANGELOG.md
+include SECURITY.md
+include README.md
+include pyproject.toml
+include build_backend.py
+include sentrysaml.sh
+include sentrysaml-gui.sh
+include samlprobe.sh
+include samlprobe-gui.sh
+include install-linux.sh
+recursive-include samlprobe/schemas *.xsd *.txt
+include samlprobe/sentrysaml.png
+recursive-include tests *.py
+recursive-include requirements *.txt *.md
+recursive-include release *.md *.json

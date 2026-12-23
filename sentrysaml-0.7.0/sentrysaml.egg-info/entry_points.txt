@@ -1,0 +1,7 @@
+[console_scripts]
+samlprobe = samlprobe.cli:main
+sentrysaml = samlprobe.cli:main
+
+[gui_scripts]
+samlprobe-gui = samlprobe.gui_entry:main
+sentrysaml-gui = samlprobe.gui_entry:main

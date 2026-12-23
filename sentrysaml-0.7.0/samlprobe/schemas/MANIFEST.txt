@@ -1,0 +1,9 @@
+SentrySAML bundled XML schema set
+Sources: OASIS SAML 2.0 schemas and W3C XML Signature/XML Encryption schemas.
+The bundled files are local, offline copies. Their external schema imports are rewritten to package-local filenames and legacy external DTD declarations are removed. SentrySAML never fetches schemas from a SAML message or the network.
+
+File | Upstream source | SHA-256 (bundled, sanitized) | Bytes
+saml-schema-protocol-2.0.xsd | https://docs.oasis-open.org/security/saml/v2.0/saml-schema-protocol-2.0.xsd | 68339b6f6d45a89a5f8bfa133e07640be2479041e8d61071527fc913bc027c8a | 13466
+saml-schema-assertion-2.0.xsd | https://docs.oasis-open.org/security/saml/v2.0/saml-schema-assertion-2.0.xsd | 08e0ca7c3eb68c2e8b8d36f038e8c1f4b9e88d6a3b8633e48475dd56762d1717 | 12774
+xmldsig-core-schema.xsd | https://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd | ad0bbf9b06c4d4d0973aa8f6adcf446d200baa477d2da1f0d2840413e89510f5 | 10005
+xenc-schema.xsd | https://www.w3.org/TR/2002/REC-xmlenc-core-20021210/xenc-schema.xsd | 6b5b9cfc8b6149440abee8e31eecb20d38b3e72185074ecafbff6c48e8c5d8fd | 4831

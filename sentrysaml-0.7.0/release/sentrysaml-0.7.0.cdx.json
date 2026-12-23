@@ -1,0 +1,141 @@
+{
+  "components": [
+    {
+      "bom-ref": "BomRef.2788147691072317.6607661925182574",
+      "name": "cffi",
+      "type": "library",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "sentrysaml:testedWheelFilename",
+          "value": "cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        },
+        {
+          "name": "sentrysaml:testedWheelSHA256",
+          "value": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "BomRef.7022074950367959.3867136688995375",
+      "name": "cryptography",
+      "type": "library",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "properties": [
+        {
+          "name": "sentrysaml:testedWheelFilename",
+          "value": "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl"
+        },
+        {
+          "name": "sentrysaml:testedWheelSHA256",
+          "value": "17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54"
+        }
+      ]
+    },
+    {
+      "bom-ref": "BomRef.5123605361177086.4897825325094183",
+      "name": "lxml",
+      "type": "library",
+      "version": "6.1.3",
+      "purl": "pkg:pypi/lxml@6.1.3",
+      "properties": [
+        {
+          "name": "sentrysaml:testedWheelFilename",
+          "value": "lxml-6.1.3-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+        },
+        {
+          "name": "sentrysaml:testedWheelSHA256",
+          "value": "d85dfab42dd672f87a7f76e9de7172962aee69fa12044f0d6e1a23cbd53fb80e"
+        }
+      ]
+    },
+    {
+      "bom-ref": "BomRef.7217951317072047.9719115606196861",
+      "name": "pycparser",
+      "type": "library",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "properties": [
+        {
+          "name": "sentrysaml:testedWheelFilename",
+          "value": "pycparser-3.12-py3-none-any.whl"
+        },
+        {
+          "name": "sentrysaml:testedWheelSHA256",
+          "value": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+        }
+      ]
+    },
+    {
+      "bom-ref": "BomRef.0026771270063971064.39680128948910587",
+      "name": "xmlsec",
+      "type": "library",
+      "version": "1.3.18",
+      "purl": "pkg:pypi/xmlsec@1.3.18",
+      "properties": [
+        {
+          "name": "sentrysaml:testedWheelFilename",
+          "value": "xmlsec-1.3.18-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+        },
+        {
+          "name": "sentrysaml:testedWheelSHA256",
+          "value": "426d9b743253430fc3bc077dbe956b589c32e77071d864abc5ed22f07f574969"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "BomRef.0026771270063971064.39680128948910587"
+    },
+    {
+      "ref": "BomRef.2788147691072317.6607661925182574"
+    },
+    {
+      "ref": "BomRef.5123605361177086.4897825325094183"
+    },
+    {
+      "ref": "BomRef.7022074950367959.3867136688995375"
+    },
+    {
+      "ref": "BomRef.7217951317072047.9719115606196861"
+    },
+    {
+      "ref": "pkg:pypi/sentrysaml@0.7.0",
+      "dependsOn": [
+        "BomRef.0026771270063971064.39680128948910587",
+        "BomRef.2788147691072317.6607661925182574",
+        "BomRef.5123605361177086.4897825325094183",
+        "BomRef.7022074950367959.3867136688995375",
+        "BomRef.7217951317072047.9719115606196861"
+      ]
+    }
+  ],
+  "metadata": {
+    "timestamp": "2026-12-18T20:06:25.118621+00:00",
+    "component": {
+      "bom-ref": "pkg:pypi/sentrysaml@0.7.0",
+      "type": "application",
+      "name": "sentrysaml",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/sentrysaml@0.7.0"
+    },
+    "properties": [
+      {
+        "name": "sentrysaml:scope",
+        "value": "Exact CPython 3.13 Linux x86_64 Python runtime wheels; native libraries are inventoried separately and not fully represented here."
+      },
+      {
+        "name": "sentrysaml:licenseStatus",
+        "value": "Original authoritative license/copyright grant not supplied; see LICENSING.md."
+      }
+    ]
+  },
+  "serialNumber": "urn:uuid:7dd28719-1cd9-4e02-9ec0-cb4b05e87484",
+  "version": 1,
+  "$schema": "http://cyclonedx.org/schema/bom-1.4.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4"
+}

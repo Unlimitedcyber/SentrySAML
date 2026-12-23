@@ -1,0 +1,172 @@
+{
+  "format": "sentrysaml-adversarial-verification/v1",
+  "verification_date": "2026-12-18",
+  "diagnostic_boundary": "DIAGNOSTIC_PASS is not a complete Web SSO authentication decision; web_sso_authentication_decision remains NOT_EVALUATED.",
+  "product_regression_suite": {
+    "passed": 165,
+    "skipped": 0,
+    "display": "Xvfb",
+    "ruff": "All checks passed"
+  },
+  "campaigns": {
+    "signature": {
+      "cases": 52,
+      "oracle_violations": [],
+      "execution_errors": [],
+      "overall_counts": {
+        "PASS": 19,
+        "FAIL": 24,
+        "WARN": 9
+      },
+      "java_class_loading_errors": 0,
+      "cross_engine_differentials": [
+        {
+          "name": "keyinfo_attacker_keyvalue_injected",
+          "classification": "Trusted-signed document: SentrySAML and Java use the pinned key; strict SignXML rejects ambiguous KeyInfo. No key substitution."
+        },
+        {
+          "name": "xsw_assertion_signed_plus_unsigned_direct",
+          "classification": "SignXML/Java validate the assertion signature only; SentrySAML correctly fails overall coverage because another assertion and the Response wrapper are unsigned."
+        },
+        {
+          "name": "_signature_object",
+          "classification": "SignXML/Java core XMLDSig validation accepts the signature; SentrySAML narrow-profile preflight rejects unsupported Signature/Object and fails overall."
+        }
+      ]
+    },
+    "keyinfo": {
+      "cases": 16,
+      "oracle_violations": [],
+      "attacker_signature_pass_under_trusted_pin": [],
+      "network_http_hits": [],
+      "canary_leaks": [],
+      "java_class_loading_errors": 0,
+      "same_key_nonempty_keyinfo_overall_pass_count": 5,
+      "interpretation": "Document KeyInfo can coexist with PASS when the pinned key actually signed the document; it is reported and cryptographically ignored. This is not attacker-key substitution."
+    },
+    "weak_algorithms": {
+      "defined_cases": 13,
+      "executed_cases": 13,
+      "setup_errors": [],
+      "oracle_violations": [],
+      "sentry_overall": {
+        "PASS": 1,
+        "FAIL": 12
+      },
+      "engine_acceptance_counts": {
+        "signxml_strict": 3,
+        "signxml_legacy": 11,
+        "java_default": 5,
+        "java_legacy": 11
+      },
+      "classification": "RSA-1024/exponent-3 and SHA-224 differences are certificate-policy or narrow-allowlist decisions. Legacy test-only oracles accept some SHA-1/SHA-224 fixtures; SentrySAML rejects all 12 negative cases. MD5 was not accepted by the tested engines. Legacy modes are not recommended configurations."
+    },
+    "fuzz_and_parser": {
+      "arbitrary_byte_examples": 400,
+      "structured_xml_examples": 600,
+      "base64_examples": 300,
+      "failures": [],
+      "directed_parser_cases": 38,
+      "network_http_hits": [],
+      "canary_leaks": [],
+      "accepted_root_differentials": [],
+      "accepted_text_differentials": [],
+      "parser_differentials": [
+        {
+          "name": "encoding_utf32le",
+          "sentry_accepted": false,
+          "python_et_accepted": false,
+          "java_accepted": true,
+          "sentry_error": "ValueError: XML failed safe preflight before tree construction: not well-formed (invalid token): line 1, column 1",
+          "classification": "Conservative SentrySAML/Python rejection; Java accepts this UTF-32 variant. Interoperability difference, not an accepted-content mismatch."
+        },
+        {
+          "name": "encoding_utf32be",
+          "sentry_accepted": false,
+          "python_et_accepted": false,
+          "java_accepted": true,
+          "sentry_error": "ValueError: XML failed safe preflight before tree construction: not well-formed (invalid token): line 1, column 0",
+          "classification": "Conservative SentrySAML/Python rejection; Java accepts this UTF-32 variant. Interoperability difference, not an accepted-content mismatch."
+        },
+        {
+          "name": "internal_dtd_entity",
+          "sentry_accepted": false,
+          "python_et_accepted": true,
+          "java_accepted": false,
+          "sentry_error": "ValueError: DOCTYPE declarations are not accepted.",
+          "classification": "SentrySAML and Java reject DOCTYPE; Python ElementTree accepts and expands the internal entity. No SentrySAML entity/canary exposure."
+        }
+      ],
+      "resource_cases": [
+        {
+          "case": "depth_126",
+          "bytes": 3574,
+          "elapsed_seconds": 0.008125702000143065,
+          "overall": "FAIL",
+          "xml.parse": "PASS",
+          "xml.resource_limits": "PASS"
+        },
+        {
+          "case": "depth_127",
+          "bytes": 3601,
+          "elapsed_seconds": 0.0037245359999360517,
+          "overall": "FAIL",
+          "xml.parse": "SKIP",
+          "xml.resource_limits": "FAIL"
+        },
+        {
+          "case": "depth_128",
+          "bytes": 3628,
+          "elapsed_seconds": 0.003012928999851283,
+          "overall": "FAIL",
+          "xml.parse": "SKIP",
+          "xml.resource_limits": "FAIL"
+        },
+        {
+          "case": "depth_129",
+          "bytes": 3655,
+          "elapsed_seconds": 0.0026940909997392737,
+          "overall": "FAIL",
+          "xml.parse": "SKIP",
+          "xml.resource_limits": "FAIL"
+        },
+        {
+          "case": "depth_257",
+          "bytes": 7111,
+          "elapsed_seconds": 0.002598474000023998,
+          "overall": "FAIL",
+          "xml.parse": "SKIP",
+          "xml.resource_limits": "FAIL"
+        },
+        {
+          "case": "nodes_50001",
+          "bytes": 400092,
+          "elapsed_seconds": 0.004123435999645153,
+          "overall": "FAIL",
+          "xml.parse": "SKIP",
+          "xml.resource_limits": "FAIL"
+        }
+      ]
+    },
+    "filesystem": {
+      "expectations_passed": 13,
+      "expectations_total": 13,
+      "failed_expectations": [],
+      "includes": [
+        "broken/loop and record symlinks",
+        "hardlinks and report aliases",
+        "SQL marker preservation",
+        "GUI/CLI history modes",
+        "1 MB reference-cache ceiling",
+        "optimized worker control",
+        "fixed-path report opener"
+      ]
+    }
+  },
+  "limitations": [
+    "Synthetic local fixtures only; no real IdP, SP, ACS, metadata service, or login flow was tested.",
+    "SignXML and Java are independent XMLDSig/parser oracles, not complete SAML Service Provider stacks.",
+    "Cross-engine acceptance differences are classified above; a narrower XMLDSig pass is not full SAML profile acceptance.",
+    "No network-namespace or OS-sandbox isolation is claimed. Timing values are observations, not benchmarks."
+  ]
+}

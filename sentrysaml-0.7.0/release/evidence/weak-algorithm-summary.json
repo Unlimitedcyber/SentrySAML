@@ -1,0 +1,112 @@
+{
+  "defined_cases": 13,
+  "executed_cases": 13,
+  "setup_errors": [],
+  "oracle_violations": [],
+  "sentry_overall": {
+    "PASS": 1,
+    "FAIL": 12
+  },
+  "legacy_oracle_warning": "SignXML legacy and Java legacy modes deliberately enable/disable policy controls solely to determine whether negative fixtures are cryptographically well formed. They are not recommended configurations.",
+  "cross_engine_core_success": [
+    {
+      "name": "control_rsa2048_sha256",
+      "engines": {
+        "signxml_strict": true,
+        "signxml_legacy": true,
+        "java_default": true,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa1024_sha256",
+      "engines": {
+        "signxml_strict": true,
+        "signxml_legacy": true,
+        "java_default": true,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa2048_exponent3_sha256",
+      "engines": {
+        "signxml_strict": true,
+        "signxml_legacy": true,
+        "java_default": true,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa2048_digest_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa2048_signature_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa2048_both_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa1024_both_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "rsa2048_sha224",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": true,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "ecdsa_p256_digest_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "ecdsa_p256_signature_sha1",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": false,
+        "java_legacy": true
+      }
+    },
+    {
+      "name": "ecdsa_p256_sha224",
+      "engines": {
+        "signxml_strict": false,
+        "signxml_legacy": true,
+        "java_default": true,
+        "java_legacy": true
+      }
+    }
+  ]
+}

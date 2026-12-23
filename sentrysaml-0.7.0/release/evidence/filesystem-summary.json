@@ -1,0 +1,20 @@
+{
+  "expectations": {
+    "missing_history_clean": true,
+    "broken_history_warns": true,
+    "loop_history_warns": true,
+    "normal_history_controls": true,
+    "record_symlink_targets_unchanged": true,
+    "sql_injection_blocked": true,
+    "report_alias_defenses": true,
+    "cli_overwrite_aliases_blocked": true,
+    "gui_history_modes_execute": true,
+    "cli_history_string_paths": true,
+    "reference_cache_limit_enforced": true,
+    "optimized_worker_control": true,
+    "gui_opener_hardening": true
+  },
+  "failed_expectations": [],
+  "expectation_count": 13,
+  "passed_expectation_count": 13
+}

@@ -1,0 +1,86 @@
+{
+  "hypothesis": {
+    "arbitrary_bytes": {
+      "status": "completed",
+      "failure": null
+    },
+    "structured_xml": {
+      "status": "completed",
+      "failure": null
+    },
+    "base64_whitespace": {
+      "status": "completed",
+      "failure": null
+    }
+  },
+  "counts": {
+    "arbitrary_examples": 400,
+    "structured_examples": 600,
+    "base64_examples": 300,
+    "max_probe_seconds": 0.019715271999757533
+  },
+  "parser_corpus_count": 38,
+  "sentry_java_acceptance_differentials": [
+    "encoding_utf32le",
+    "encoding_utf32be"
+  ],
+  "sentry_python_acceptance_differentials": [
+    "internal_dtd_entity"
+  ],
+  "accepted_root_differentials": [],
+  "accepted_text_differentials": [],
+  "network_http_hits": [],
+  "network_cases_with_hits": [],
+  "canary_leaks": [],
+  "resource_cases": [
+    {
+      "case": "depth_126",
+      "bytes": 3574,
+      "elapsed_seconds": 0.008125702000143065,
+      "overall": "FAIL",
+      "xml.parse": "PASS",
+      "xml.resource_limits": "PASS"
+    },
+    {
+      "case": "depth_127",
+      "bytes": 3601,
+      "elapsed_seconds": 0.0037245359999360517,
+      "overall": "FAIL",
+      "xml.parse": "SKIP",
+      "xml.resource_limits": "FAIL"
+    },
+    {
+      "case": "depth_128",
+      "bytes": 3628,
+      "elapsed_seconds": 0.003012928999851283,
+      "overall": "FAIL",
+      "xml.parse": "SKIP",
+      "xml.resource_limits": "FAIL"
+    },
+    {
+      "case": "depth_129",
+      "bytes": 3655,
+      "elapsed_seconds": 0.0026940909997392737,
+      "overall": "FAIL",
+      "xml.parse": "SKIP",
+      "xml.resource_limits": "FAIL"
+    },
+    {
+      "case": "depth_257",
+      "bytes": 7111,
+      "elapsed_seconds": 0.002598474000023998,
+      "overall": "FAIL",
+      "xml.parse": "SKIP",
+      "xml.resource_limits": "FAIL"
+    },
+    {
+      "case": "nodes_50001",
+      "bytes": 400092,
+      "elapsed_seconds": 0.004123435999645153,
+      "overall": "FAIL",
+      "xml.parse": "SKIP",
+      "xml.resource_limits": "FAIL"
+    }
+  ],
+  "failures": []
+}

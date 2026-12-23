@@ -1,0 +1,6 @@
+lxml<7,>=6.1
+xmlsec<2,>=1.3.18
+cryptography<52,>=45
+
+[test]
+pytest>=8

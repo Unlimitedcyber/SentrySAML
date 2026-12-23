@@ -1,0 +1,93 @@
+{
+  "case_count": 52,
+  "categories": {
+    "control": {
+      "count": 2,
+      "oracle_violations": []
+    },
+    "tamper": {
+      "count": 1,
+      "oracle_violations": []
+    },
+    "wrong_key": {
+      "count": 1,
+      "oracle_violations": []
+    },
+    "wrong_key_control": {
+      "count": 1,
+      "oracle_violations": []
+    },
+    "keyinfo_differential": {
+      "count": 2,
+      "oracle_violations": []
+    },
+    "wrapping": {
+      "count": 6,
+      "oracle_violations": []
+    },
+    "signature_structure": {
+      "count": 11,
+      "oracle_violations": []
+    },
+    "canonicalization_content": {
+      "count": 3,
+      "oracle_violations": []
+    },
+    "profile_coverage": {
+      "count": 1,
+      "oracle_violations": []
+    },
+    "polymorphic_statement": {
+      "count": 3,
+      "oracle_violations": []
+    },
+    "polymorphic_control": {
+      "count": 4,
+      "oracle_violations": []
+    },
+    "identity_policy": {
+      "count": 2,
+      "oracle_violations": []
+    },
+    "known_regression": {
+      "count": 1,
+      "oracle_violations": []
+    },
+    "algorithm_matrix": {
+      "count": 14,
+      "oracle_violations": []
+    }
+  },
+  "oracle_violations": [],
+  "sentry_overall": {
+    "PASS": 19,
+    "FAIL": 24,
+    "WARN": 9
+  },
+  "cross_engine_disagreements": [
+    {
+      "name": "keyinfo_attacker_keyvalue_injected",
+      "signature_pass_by_engine": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "xsw_assertion_signed_plus_unsigned_direct",
+      "signature_pass_by_engine": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "_signature_object",
+      "signature_pass_by_engine": [
+        false,
+        true,
+        true
+      ]
+    }
+  ]
+}

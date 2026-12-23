@@ -1,0 +1,17 @@
+{
+  "case_count": 16,
+  "oracle_violations": [],
+  "attacker_signature_pass_under_trusted_pin": [],
+  "trusted_signature_fail_under_trusted_pin": [],
+  "untrusted_keyinfo_coexists_with_pass_but_no_substitution": [
+    "trusted_attacker_x509_pinned_trusted",
+    "trusted_attacker_keyvalue_pinned_trusted",
+    "trusted_attacker_keyname_pinned_trusted",
+    "trusted_trusted_x509_plus_attacker_keyvalue",
+    "attacker_trusted_keyvalue_pinned_attacker"
+  ],
+  "network_http_hits": [],
+  "network_cases_with_hits": [],
+  "canary_leaks": [],
+  "interpretation": "Overall PASS with injected KeyInfo is a hardening/interoperability observation only when the signature was made by the pinned key. Attacker-signed documents must never PASS under the trusted pin. Document-KeyValue verification is an explicitly unsafe positive control, not a recommended mode."
+}
